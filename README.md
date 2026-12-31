@@ -16,13 +16,12 @@ worker.js           # Cloudflare Worker (GitHub commits API)
 wrangler.jsonc      # Cloudflare deployment config
 favicon.*           # favicon assets (ico, svg, png sizes)
 apple-touch-icon.png
-blog.html           # placeholder pages (coming soon)
-now.html
-setup.html
-secops.html
-journey.html
-etc.html
-.wranglerignore     # excludes .git, .claude, .DS_Store from deploy
+blog.html           # post index
+post-*.html         # posts
+quests.html         # quests
+styles.css          # design system
+site.js             # theme + small interactions
+.assetsignore       # files that must not be public (.git, README, worker, config)
 ```
 
 ## Worker — `/api/commits`
