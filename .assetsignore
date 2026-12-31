@@ -1,0 +1,13 @@
+# Lo que Wrangler NO debe subir como archivo público
+.git
+.claude
+.wrangler
+.DS_Store
+.gitignore
+.dev.vars*
+.env*
+node_modules
+README.md
+worker.js
+wrangler.jsonc
+index_v*.html
